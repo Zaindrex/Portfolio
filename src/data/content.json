@@ -254,15 +254,26 @@
       "image": ""
     },
     {
-      "title": "",
-      "tagline": "",
-      "problem": "",
-      "highlights": [],
-      "stack": [],
-      "visual": "map",
+      "title": "Feedora",
+      "tagline": "QR-code reviews and customer analytics for local businesses.",
+      "problem": "Most happy customers never leave a review. Feedora gives each venue a QR code: customers rate their visit, can get AI-drafted reviews built only from their own feedback, and post them to Google themselves, while owners track scans, ratings and click-throughs.",
+      "highlights": [
+        "Policy-safe review flow: same path to Google for every rating, nothing auto-posted, every word editable",
+        "AI review drafts from a Supabase Edge Function with server-side keys and rate limits",
+        "Owner and admin dashboards with analytics, multi-venue management and downloadable QR codes"
+      ],
+      "stack": [
+        "React",
+        "TypeScript",
+        "Supabase",
+        "PostgreSQL",
+        "Tailwind",
+        "Recharts"
+      ],
+      "visual": "review",
       "status": "",
-      "live": "",
-      "repo": "",
+      "live": "https://zaindrex.github.io/Feedora/",
+      "repo": "https://github.com/Zaindrex/Feedora",
       "image": ""
     }
   ],
