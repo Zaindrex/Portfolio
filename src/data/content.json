@@ -189,25 +189,26 @@
       "image": ""
     },
     {
-      "title": "AI Research Assistant",
-      "tagline": "Ask questions across academic papers, answered by a local LLM.",
-      "problem": "Skimming dozens of papers for one answer is slow. This RAG app retrieves the relevant passages with semantic search and summarises them with a locally hosted model.",
+      "title": "Research Studio",
+      "tagline": "Find, screen and analyze research papers, then draft an IEEE paper in LaTeX.",
+      "problem": "A literature review means finding dozens of relevant papers, reading them and writing it all up. Research Studio searches arXiv and OpenAlex, has an LLM screen every abstract, and turns the papers it keeps into cited insights, Q&A and an IEEE-format draft.",
       "highlights": [
-        "Qdrant vector search over 100+ research articles",
-        "LangChain retrieval pipeline with Ollama for fully local inference",
-        "~90% answer relevance in evaluation"
+        "LLM relevance screening of arXiv + OpenAlex results, keeping up to 50 papers",
+        "Hybrid retrieval: BM25 + local embeddings merged with Reciprocal Rank Fusion, with cited answers",
+        "Generates IEEE LaTeX papers with BibTeX from real metadata, plus a PDF preview"
       ],
       "stack": [
         "Python",
-        "LangChain",
-        "Qdrant",
-        "Ollama",
-        "Gradio"
+        "FastAPI",
+        "React",
+        "TypeScript",
+        "Gemini",
+        "Ollama"
       ],
       "visual": "rag",
       "status": "",
       "live": "",
-      "repo": "https://github.com/Zaindrex/AI-Research-Assistant",
+      "repo": "https://github.com/Zaindrex/Research-Studio",
       "image": ""
     },
     {
