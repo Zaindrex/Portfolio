@@ -233,27 +233,6 @@
       "image": ""
     },
     {
-      "title": "Sign Language Interpreter",
-      "tagline": "Real-time hand-sign recognition with speech output.",
-      "problem": "Bridging sign language and speech in real time using only a webcam: detect the hand, classify the gesture, speak the word.",
-      "highlights": [
-        "MediaPipe hand-landmark detection + OpenCV preprocessing",
-        "TensorFlow gesture classifier trained on 100+ collected samples",
-        "Speech output and modular retraining for new signs"
-      ],
-      "stack": [
-        "Python",
-        "OpenCV",
-        "MediaPipe",
-        "TensorFlow"
-      ],
-      "visual": "sign",
-      "status": "",
-      "live": "",
-      "repo": "https://github.com/Zaindrex/Sign_language_interpreter",
-      "image": ""
-    },
-    {
       "title": "Feedora",
       "tagline": "QR-code reviews and customer analytics for local businesses.",
       "problem": "Most happy customers never leave a review. Feedora gives each venue a QR code: customers rate their visit, can get AI-drafted reviews built only from their own feedback, and post them to Google themselves, while owners track scans, ratings and click-throughs.",
@@ -274,6 +253,27 @@
       "status": "",
       "live": "https://zaindrex.github.io/Feedora/",
       "repo": "https://github.com/Zaindrex/Feedora",
+      "image": ""
+    },
+    {
+      "title": "Sign Language Interpreter",
+      "tagline": "Real-time hand-sign recognition with speech output.",
+      "problem": "Bridging sign language and speech in real time using only a webcam: detect the hand, classify the gesture, speak the word.",
+      "highlights": [
+        "MediaPipe hand-landmark detection + OpenCV preprocessing",
+        "TensorFlow gesture classifier trained on 100+ collected samples",
+        "Speech output and modular retraining for new signs"
+      ],
+      "stack": [
+        "Python",
+        "OpenCV",
+        "MediaPipe",
+        "TensorFlow"
+      ],
+      "visual": "sign",
+      "status": "",
+      "live": "",
+      "repo": "https://github.com/Zaindrex/Sign_language_interpreter",
       "image": ""
     }
   ],
